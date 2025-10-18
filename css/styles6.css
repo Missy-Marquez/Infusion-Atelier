@@ -1,0 +1,381 @@
+@charset "utf-8";
+@font-face {
+  font-family: "Eagle Lake";
+  src: url("../Fonts/Eagle_Lake/EagleLake-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Libertinus Sans";
+  src: url("../Fonts/Libertinus_Sans/LibertinusSans-Regular.ttf") format("truetype");
+}
+/*
+   Author: Marquez, Jessa Michelle G.
+   Section: CS- 202
+   Activity: Infusion Atelier
+   Subject: Intro to WebCS
+   Date: August 23, 2025
+*/
+
+/*css reset*/
+body, header, nav, main, footer, h1, div, img, ul{
+        margin: 0;
+        padding: 0;
+        border: 0;
+}
+
+body { background-color: #4c694c;}
+
+img {max-width: 100%;
+display: block;}
+
+/*CSS STYLES FOR HEADER*/
+
+/*STYLE RULES FOR MOBILE VIEWPORT*/
+
+header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  background-color: #4c694c;
+  border-style: double none;
+  border-width: 4px;
+  border-color: #BFB45F;
+  font-size: 30px;
+  text-align: center;
+  padding: 12px 0;
+  width: 100%;
+  height: 190px;
+}
+
+header img{
+  margin: 0 auto;
+}
+
+/*CSS styles for nav area*/
+
+nav {
+  padding: 1%;
+  margin-bottom: 1%;
+}
+
+nav ul {
+  list-style-type: none;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: block;
+  font-weight: bold;
+  font-family:'Eagle Lake';
+  border-top: 1px solid #BFB45F;
+  font-size: 1.5em;
+}
+
+nav li:first-child {
+  border-top: none;
+}
+
+nav li a {
+  color: #BFB45F;
+  display: block;
+  text-align: center;
+  padding: 0.5em 1em;
+  text-decoration: none;
+  width: 100%;
+}
+
+h2, h3 {
+   font-family: "Eagle Lake";
+}
+
+body {
+  color: #262626;
+  background-color: #4c694c;
+  font-family: "Libertinus Sans";
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/*Show mobile class, hide tablet tablet-desktop class*/
+
+.mobile {
+  display: block;
+}
+
+.tablet-desktop{ display: none;}
+
+main {
+  clear: left;
+  background-color: #FDF0D5;
+  padding: 2%;
+  font-size: 1.15em;
+  font-family: "Libertinus Sans";
+}
+
+.tel-link {
+  background-color: #4c694c;
+  padding: 2%;
+  margin: 0 auto;
+  width: 80%;
+  text-align: center;
+  border-radius: 5px;
+}
+ .tel-link a {
+  color: #FDF0D5;
+  text-decoration: none;
+  font-size: 1.5em;
+  display: block;
+ }
+ 
+#tealeaves, #fandf, #enchance {
+  margin: 0 2%;
+}
+
+.round {border-radius: 8px;}
+
+#contact {
+  text-align: center;
+}
+
+#contact .contact-email-link{
+  color: #4c694c;
+  text-decoration: none;
+}
+
+.action {
+  font-size: 1.35em;
+  color: #666666;
+  font-weight: none;
+}
+.external link {
+  color:#666666;
+  font-weight: bold;
+  text-decoration: none;
+}
+.map {
+  border: 2px solid #000;
+  width: 95% ;
+  height: 50%;
+}
+/*CSS styles for the footer*/
+
+footer {
+  font-size: 0.75em;
+  color: #BFB45F;
+  text-align: center;
+  background-color: #4c694c;
+  border-style: double none;
+  border-width: 4px;
+  border-color: #BFB45F;
+  padding: 1em 0;
+  margin-top: auto;
+}
+
+footer p a {
+  color: #BFB45F;
+  text-decoration: none;
+}
+
+
+/*Media Query for Tablet Viewport*/
+
+@media screen and (min-width: 630px), print {
+
+/*Tablet Viewport: Show tablet-desktop class, hide mobile class*/
+.mobile {
+  display: none;
+}
+
+.tablet-desktop {
+  display: block;
+
+}
+
+/* Tablet Viewport: Style rule for header */
+header {
+  position: static;
+  padding-bottom: 2%;
+  background-color: #4c694c;
+  border-style: double none;
+  border-width: 4px;
+  border-color: #BFB45F;
+}
+
+#hero img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+
+/* CSS styles for the main section*/
+main {
+  background-color: #FDF0D5;
+  padding: 2%;
+  font-size: 1.15em;
+  overflow: auto;
+}
+
+/*Tablet Viewport: Style rules for nav area*/
+nav li {
+  border-top: none;
+  display: inline-block;
+  font-weight: bold;
+  font-family:'Eagle Lake';
+  border-right: 1px solid #BFB45F;
+}
+
+
+nav li:last-child{
+  border-right: none;
+}
+
+nav li a {
+  text-decoration: none;
+  padding: 0.1em 0.75em;
+}
+
+nav li a:visited {
+  color:#BFB45F;
+}
+
+/*Tablet Viewport: Style rules for main content area*/
+main ul {
+  margin: 0 0 4% 10%;
+}
+
+
+
+.tel-link {
+  background-color: #4c694c;
+  color: #BFB45F;
+  border-style: double;
+  border-width: 4px;
+  border-color: #BFB45F;
+  padding: 2%;
+  margin: 0 auto;
+  width: 80%;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.hours {
+  margin-left: 10%;
+}
+
+.tel-link a {
+  color:#BFB45F;
+  text-decoration: none;
+  font-size: 1.5em;
+  display: block;
+}
+
+hr {
+  padding: 0%;
+  border-style: double none;
+  border-width: 3px;
+  border-color: #BFB45F;
+}
+
+#tealeaves, #fandf, #enchance {
+  margin: 0 2%;
+}
+
+
+#signature{
+  border-top: 1px double #BFB45F;
+  border-bottom: 1px double #BFB45F;
+  background-color: #4c694c84;
+  padding: 1% 2%;
+}
+
+#signature dt {
+  font-weight: bold;
+}
+
+#signature dd {
+  padding: 0.5% 1% 2% 0;
+}
+
+.tel-num {
+  font-size: 1.25em;
+}
+.map {
+  width: 600px;
+  height: 450px;
+}
+}
+
+/* Media Query for Desktop Viewport*/
+@media screen and (min-width: 769px), print {
+/*Desktop Viewport: Style Rule for Header*/
+header {
+  width: 25%;
+  float: left;
+  padding-bottom: 0;
+}
+
+nav {
+  float: right;
+  width: 70%;
+  margin: 4em 1em 0 0;
+}
+
+nav ul {
+  text-align: right;
+}
+
+nav li {
+  border: none;
+}
+
+nav li a {
+  padding: 0.5em 1em;
+}
+/*Desktop Viewport: Style Rules for main content*/
+
+main {
+  clear: left;
+}
+
+main h1 {
+  font-size: 1.8em;
+}
+
+#tealeaves, #fandf, #enchance {
+  width: 29%;
+  float: left;
+  margin: 0 2%;
+}
+
+#signature {
+  clear: left;
+}
+
+}
+
+/* Media Query for Large Desktop Viewports*/
+@media screen and (min-width: 1920px){
+
+  #container {
+    width: 1920px;
+    margin: 0 auto;
+  }
+
+}
+
+/*Media Query for Print*/
+@media print{
+
+  body {
+    background-color: #FDF0D5;
+    color:#262626
+  }
+}
+
+
